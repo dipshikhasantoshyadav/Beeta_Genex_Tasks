@@ -1,0 +1,37 @@
+# BeetaGenex – Bioinformatics Internship Tasks
+
+This repository contains the tasks and mini-project completed as part of my BeetaGenex Bioinformatics Internship.
+
+During these tasks, I got an opportunity to explore different biological databases and learn how bioinformatics tools are used for sequence comparison, multiple sequence alignment, protein structure visualisation and drug discovery.
+
+## Tasks
+
+**Task 1 – DNA and Protein Sequence Analysis**
+
+Comparison of GAPDH nucleotide sequences using BLASTn and p53 protein sequences using BLASTp.
+
+**Task 2 – Multiple Sequence Alignment**
+
+Comparison of insulin protein sequences from five different organisms using Clustal Omega and MUSCLE.
+
+**Task 3 – Protein Structure Exploration**
+
+Exploring the predicted 3D structure of mouse Lipoprotein Lipase (LPL) using AlphaFold and NCBI iCn3D.
+
+**Task 5 – Mini Project**
+
+Bioinformatics in Drug Discovery: A Case Study of SARS-CoV-2 Main Protease.
+
+## Tools and Databases
+
+- NCBI
+- BLASTn and BLASTp
+- UniProt
+- Clustal Omega
+- MUSCLE
+- AlphaFold
+- NCBI iCn3D
+
+## About the Work
+
+The repository includes the assignment reports, observations, results and conclusions from the tasks. It reflects my initial learning and practical understanding of some commonly used bioinformatics tools.
