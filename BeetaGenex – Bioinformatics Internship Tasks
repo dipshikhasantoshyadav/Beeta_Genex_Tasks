@@ -6,19 +6,19 @@ During these tasks, I got an opportunity to explore different biological databas
 
 ## Tasks
 
-**Task 1 – DNA and Protein Sequence Analysis**
+Task 1 – DNA and Protein Sequence Analysis
 
 Comparison of GAPDH nucleotide sequences using BLASTn and p53 protein sequences using BLASTp.
 
-**Task 2 – Multiple Sequence Alignment**
+Task 2 – Multiple Sequence Alignment
 
 Comparison of insulin protein sequences from five different organisms using Clustal Omega and MUSCLE.
 
-**Task 3 – Protein Structure Exploration**
+Task 3 – Protein Structure Exploration
 
 Exploring the predicted 3D structure of mouse Lipoprotein Lipase (LPL) using AlphaFold and NCBI iCn3D.
 
-**Task 5 – Mini Project**
+Task 5 – Mini Project
 
 Bioinformatics in Drug Discovery: A Case Study of SARS-CoV-2 Main Protease.
 
@@ -32,6 +32,3 @@ Bioinformatics in Drug Discovery: A Case Study of SARS-CoV-2 Main Protease.
 - AlphaFold
 - NCBI iCn3D
 
-## About the Work
-
-The repository includes the assignment reports, observations, results and conclusions from the tasks. It reflects my initial learning and practical understanding of some commonly used bioinformatics tools.
